@@ -261,8 +261,7 @@ Beauty industry users love visual software. Prefer:
 
 1. **WhatsApp-first** (future milestone) — booking confirmations, reminders, "running late" messaging. WhatsApp is infrastructure in SA.
 2. **Low-data optimised** — fast pages, optimised images, lightweight frontend. Many users on mobile data with mid-range Android phones.
-3. **Mixed payment methods** — EFT, card, cash, deposits. Not Stripe-only card culture.
-4. **Multilingual readiness** — English first, but structure for isiZulu/Afrikaans in future.
+3. **Multilingual readiness** — English first, but structure for isiZulu/Afrikaans in future.
 
 ### Public Landing Page Design
 
